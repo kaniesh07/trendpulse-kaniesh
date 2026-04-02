@@ -1,0 +1,938 @@
+[
+  {
+    "post_id": 47609694,
+    "title": "Email obfuscation: What works in 2026?",
+    "category": "technology",
+    "score": 35,
+    "num_comments": 5,
+    "author": "jaden",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47610336,
+    "title": "r/programming bans all discussion of LLM programming",
+    "category": "technology",
+    "score": 75,
+    "num_comments": 42,
+    "author": "cryptoz",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47609294,
+    "title": "The Claude Code Leak",
+    "category": "technology",
+    "score": 100,
+    "num_comments": 60,
+    "author": "mergesort",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47603737,
+    "title": "AI for American-produced cement and concrete",
+    "category": "technology",
+    "score": 185,
+    "num_comments": 109,
+    "author": "latchkey",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47596739,
+    "title": "Mercor says it was hit by cyberattack tied to compromise LiteLLM",
+    "category": "technology",
+    "score": 8,
+    "num_comments": 0,
+    "author": "jackson-mcd",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47558531,
+    "title": "AI Perfected Chess. Humans Made It Unpredictable Again",
+    "category": "technology",
+    "score": 13,
+    "num_comments": 1,
+    "author": "GMoromisato",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47609752,
+    "title": "The future of code search is not regex – 100x faster than ripgrep",
+    "category": "technology",
+    "score": 24,
+    "num_comments": 13,
+    "author": "neogoose",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47605677,
+    "title": "Signing data structures the wrong way",
+    "category": "technology",
+    "score": 94,
+    "num_comments": 42,
+    "author": "malgorithms",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47557385,
+    "title": "The revenge of the data scientist",
+    "category": "technology",
+    "score": 132,
+    "num_comments": 27,
+    "author": "hamelsmu",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47572714,
+    "title": "Escaping the Ogallala Trap",
+    "category": "technology",
+    "score": 10,
+    "num_comments": 12,
+    "author": "surprisetalk",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47565307,
+    "title": "Windows 95 defenses against installers that overwrite a file with an older one",
+    "category": "technology",
+    "score": 142,
+    "num_comments": 70,
+    "author": "michelangelo",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47599510,
+    "title": "Random numbers, Persian code: A mysterious signal transfixes radio sleuths",
+    "category": "technology",
+    "score": 112,
+    "num_comments": 113,
+    "author": "thinkingemote",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47571183,
+    "title": "Show HN: CLI to order groceries via reverse-engineered REWE API (Haskell)",
+    "category": "technology",
+    "score": 189,
+    "num_comments": 78,
+    "author": "wazHFsRy",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47608155,
+    "title": "ZomboCom stolen by a hacker, sold, now replaced with AI-generated makeover",
+    "category": "technology",
+    "score": 67,
+    "num_comments": 28,
+    "author": "bananaboy",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47609425,
+    "title": "Show HN: We open-sourced our content writing workflow as a Claude Code skill",
+    "category": "technology",
+    "score": 3,
+    "num_comments": 0,
+    "author": "arximughal",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47609316,
+    "title": "Refine: AI-Powered Peer Review",
+    "category": "technology",
+    "score": 4,
+    "num_comments": 1,
+    "author": "maxutility",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47565350,
+    "title": "An Introduction to Writing Systems and Unicode",
+    "category": "technology",
+    "score": 62,
+    "num_comments": 12,
+    "author": "mariuz",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47608130,
+    "title": "Montana referendum to outlaw corporate campaign contributions [video]",
+    "category": "technology",
+    "score": 50,
+    "num_comments": 8,
+    "author": "le-mark",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47610347,
+    "title": "Will AI Eventually Thrive Outside the Moat?",
+    "category": "technology",
+    "score": 4,
+    "num_comments": 0,
+    "author": "50kIters",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47592755,
+    "title": "OpenAI closes funding round at an $852B valuation",
+    "category": "technology",
+    "score": 515,
+    "num_comments": 485,
+    "author": "surprisetalk",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47604245,
+    "title": "Ukrainian drone holds position for 6 weeks",
+    "category": "technology",
+    "score": 143,
+    "num_comments": 160,
+    "author": "AftHurrahWinch",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47604218,
+    "title": "The AI Marketing BS Index",
+    "category": "technology",
+    "score": 96,
+    "num_comments": 19,
+    "author": "speckx",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47609757,
+    "title": "Why Iran targeted Amazon data centers",
+    "category": "technology",
+    "score": 11,
+    "num_comments": 4,
+    "author": "throwaway2037",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47602986,
+    "title": "Show HN: Real-time dashboard for Claude Code agent teams",
+    "category": "technology",
+    "score": 71,
+    "num_comments": 22,
+    "author": "simple10",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47603131,
+    "title": "Google Cloud: Investing in the Future of PostgreSQL",
+    "category": "technology",
+    "score": 25,
+    "num_comments": 7,
+    "author": "kevincox",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47558733,
+    "title": "From 300KB to 69KB per Token: How LLM Architectures Solve the KV Cache Problem",
+    "category": "technology",
+    "score": 155,
+    "num_comments": 11,
+    "author": "future-shock-ai",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47604768,
+    "title": "Comparing C/C++ unity build with regular build on a large codebase (2024)",
+    "category": "technology",
+    "score": 11,
+    "num_comments": 2,
+    "author": "PaulHoule",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47593634,
+    "title": "Ordinary Lab Gloves May Have Skewed Microplastic Data",
+    "category": "technology",
+    "score": 135,
+    "num_comments": 52,
+    "author": "WaitWaitWha",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47607211,
+    "title": "Wikidata: WikiProject Ontology/Ontology Course",
+    "category": "technology",
+    "score": 4,
+    "num_comments": 0,
+    "author": "taubek",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47607159,
+    "title": "AbodeLLM – An offline AI assistant for Android devices, based on open models",
+    "category": "technology",
+    "score": 4,
+    "num_comments": 0,
+    "author": "shaicoleman",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47608080,
+    "title": "Show HN: 65k AI voters predict UK local elections with 75% accuracy",
+    "category": "technology",
+    "score": 6,
+    "num_comments": 3,
+    "author": "JasonDuke",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47593422,
+    "title": "Show HN: 1-Bit Bonsai, the First Commercially Viable 1-Bit LLMs",
+    "category": "technology",
+    "score": 400,
+    "num_comments": 149,
+    "author": "PrismML",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47608059,
+    "title": "43 hours battery life: Dell XPS 14 2026 lasts almost 3x longer vs MacBook Air 15",
+    "category": "technology",
+    "score": 23,
+    "num_comments": 8,
+    "author": "akyuu",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47546775,
+    "title": "Back to FreeBSD – Part 2 – Jails",
+    "category": "technology",
+    "score": 114,
+    "num_comments": 30,
+    "author": "vermaden",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47592462,
+    "title": "I traced my traffic through a home Tailscale exit node",
+    "category": "technology",
+    "score": 144,
+    "num_comments": 71,
+    "author": "stonecharioteer",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47584795,
+    "title": "Why the US Navy won't blast the Iranians and 'open' Strait of Hormuz",
+    "category": "technology",
+    "score": 446,
+    "num_comments": 1364,
+    "author": "KoftaBob",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47597085,
+    "title": "Claude Code Unpacked : A visual guide",
+    "category": "technology",
+    "score": 1053,
+    "num_comments": 371,
+    "author": "autocracy101",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47606909,
+    "title": "Cindy Cohn of the EFF Interviewed by Jon Stewart on the Daily Show [video]",
+    "category": "technology",
+    "score": 29,
+    "num_comments": 1,
+    "author": "latexr",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47602277,
+    "title": "Samsung's Blood Pressure Monitoring Feature Now Available",
+    "category": "technology",
+    "score": 11,
+    "num_comments": 1,
+    "author": "brandonb",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47586778,
+    "title": "The Claude Code Source Leak: fake tools, frustration regexes, undercover mode",
+    "category": "technology",
+    "score": 1349,
+    "num_comments": 552,
+    "author": "alex000kim",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47541746,
+    "title": "Show HN: Forkrun – NUMA-aware shell parallelizer (50×–400× faster than parallel)",
+    "category": "worldnews",
+    "score": 144,
+    "num_comments": 39,
+    "author": "jkool702",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47601310,
+    "title": "Iran war sparks renewables boom as Europeans rush to buy solar, heat pumps, EVs",
+    "category": "worldnews",
+    "score": 80,
+    "num_comments": 96,
+    "author": "vrganj",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47577761,
+    "title": "Fedware: Government apps that spy harder than the apps they ban",
+    "category": "worldnews",
+    "score": 678,
+    "num_comments": 274,
+    "author": "speckx",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47608790,
+    "title": "The Longest-Running Vaporware Project in the History of Computing",
+    "category": "worldnews",
+    "score": 12,
+    "num_comments": 2,
+    "author": "YounesDz",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47578572,
+    "title": "Turning a MacBook into a touchscreen with $1 of hardware (2018)",
+    "category": "worldnews",
+    "score": 406,
+    "num_comments": 227,
+    "author": "HughParry",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47557299,
+    "title": "Hardware Image Compression",
+    "category": "worldnews",
+    "score": 72,
+    "num_comments": 15,
+    "author": "luu",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47540833,
+    "title": "Hold on to Your Hardware",
+    "category": "worldnews",
+    "score": 661,
+    "num_comments": 533,
+    "author": "LucidLynx",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47590153,
+    "title": "Facial Recognition Errors Affect Millions Globally",
+    "category": "worldnews",
+    "score": 6,
+    "num_comments": 0,
+    "author": "pseudolus",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47595721,
+    "title": "Iran's Revolutionary Guards Declares War on Silicon Valley",
+    "category": "worldnews",
+    "score": 18,
+    "num_comments": 12,
+    "author": "mikelgan",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47601683,
+    "title": "Google Drive ransomware detection now on by default for paying users",
+    "category": "worldnews",
+    "score": 4,
+    "num_comments": 0,
+    "author": "Brajeshwar",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47601055,
+    "title": "Mapping pesticides to cancer risk at the country scale with spatial exposomics",
+    "category": "worldnews",
+    "score": 6,
+    "num_comments": 0,
+    "author": "bonsai_spool",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47596125,
+    "title": "Intel SGX: Global Wrapping Key Extracted",
+    "category": "worldnews",
+    "score": 17,
+    "num_comments": 3,
+    "author": "fogzen",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47605000,
+    "title": "Hegseth attempted to make large investments in defense companies before Iran War",
+    "category": "worldnews",
+    "score": 12,
+    "num_comments": 0,
+    "author": "doener",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47609564,
+    "title": "Steam on Linux Use Skyrocketed Above 5% in March",
+    "category": "sports",
+    "score": 179,
+    "num_comments": 66,
+    "author": "hkmaxpro",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47607775,
+    "title": "\"Special 301\" Comments on Nintendo Game Piracy in Asia and Latin America (1994)",
+    "category": "sports",
+    "score": 7,
+    "num_comments": 0,
+    "author": "Lammy",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47562342,
+    "title": "Digitizing photos from the 1998 Game Boy Camera",
+    "category": "sports",
+    "score": 68,
+    "num_comments": 15,
+    "author": "rockbruno",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47575403,
+    "title": "CodingFont: A game to help you pick a coding font",
+    "category": "sports",
+    "score": 488,
+    "num_comments": 236,
+    "author": "nvahalik",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47604289,
+    "title": "TinyCard Text Game Maker",
+    "category": "sports",
+    "score": 4,
+    "num_comments": 4,
+    "author": "chrisjj",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47556033,
+    "title": "rpg.actor Game Jam",
+    "category": "sports",
+    "score": 80,
+    "num_comments": 6,
+    "author": "Kye",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47593627,
+    "title": "NASA Teams Readying Artemis II Moon Rocket for Launch",
+    "category": "sports",
+    "score": 11,
+    "num_comments": 0,
+    "author": "benlarweh",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47571705,
+    "title": "Sad Story of Soviet Compact Disc Players",
+    "category": "sports",
+    "score": 9,
+    "num_comments": 1,
+    "author": "thenthenthen",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47563177,
+    "title": "Show HN: Payphone Tag is territory game using Australia's 15,000 payphones",
+    "category": "sports",
+    "score": 20,
+    "num_comments": 9,
+    "author": "gangerang",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47609725,
+    "title": "Show HN: NASA Artemis II Mission Timeline Tracker",
+    "category": "science",
+    "score": 19,
+    "num_comments": 4,
+    "author": "AustinDev",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47604155,
+    "title": "SpaceX files to go public",
+    "category": "science",
+    "score": 289,
+    "num_comments": 379,
+    "author": "nutjob2",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47607394,
+    "title": "SolveSpace (open source 2D/3D CAD) working on Windows 2000 (2025)",
+    "category": "science",
+    "score": 32,
+    "num_comments": 6,
+    "author": "ruevs",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47609883,
+    "title": "Salomi, a research repo on extreme low-bit transformer quantization",
+    "category": "science",
+    "score": 8,
+    "num_comments": 2,
+    "author": "Edward9055",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47572878,
+    "title": "How-to guide: Commissioning a Sensor Physics R&D Lab",
+    "category": "science",
+    "score": 39,
+    "num_comments": 4,
+    "author": "MagneLauritzen",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47588349,
+    "title": "GitHub Monaspace Case Study",
+    "category": "science",
+    "score": 144,
+    "num_comments": 48,
+    "author": "homebrewer",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47586614,
+    "title": "Open source CAD in the browser (Solvespace)",
+    "category": "science",
+    "score": 364,
+    "num_comments": 123,
+    "author": "phkahler",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47578086,
+    "title": "Vulnerability research is cooked",
+    "category": "science",
+    "score": 252,
+    "num_comments": 168,
+    "author": "pedro84",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47548164,
+    "title": "Researchers find 3,500-year-old loom that reveals textile revolution",
+    "category": "science",
+    "score": 132,
+    "num_comments": 19,
+    "author": "geox",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47605132,
+    "title": "SpaceX files for IPO, targets $1.75T valuation",
+    "category": "science",
+    "score": 11,
+    "num_comments": 2,
+    "author": "AndrewDucker",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47598415,
+    "title": "A million new SpaceX satellites will destroy the night sky",
+    "category": "science",
+    "score": 48,
+    "num_comments": 37,
+    "author": "01-_-",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47585860,
+    "title": "In Expanding de Sitter Space, Quantum Mechanics Gets More Elusive",
+    "category": "science",
+    "score": 32,
+    "num_comments": 2,
+    "author": "pseudolus",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47605235,
+    "title": "NASA's Artemis II Crew Launches to the Moon (Official Broadcast) [video]",
+    "category": "science",
+    "score": 5,
+    "num_comments": 1,
+    "author": "twalichiewicz",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47603696,
+    "title": "Pesticides and cancer: researchers find a connection at the national level",
+    "category": "science",
+    "score": 6,
+    "num_comments": 1,
+    "author": "MrDresden",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47592280,
+    "title": "Show HN: Multi-agent autoresearch for ANE inference beats Apple's CoreML by 6×",
+    "category": "science",
+    "score": 6,
+    "num_comments": 0,
+    "author": "christinetyip",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47601957,
+    "title": "Launch day has arrived for NASA's Artemis II mission–here's what to expect",
+    "category": "science",
+    "score": 5,
+    "num_comments": 0,
+    "author": "Archelaos",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47546911,
+    "title": "Capability-Based Security for Redox: Namespace and CWD as Capabilities",
+    "category": "science",
+    "score": 64,
+    "num_comments": 9,
+    "author": "ejplatzer",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47557921,
+    "title": "Show HN: Git bayesect – Bayesian Git bisection for non-deterministic bugs",
+    "category": "entertainment",
+    "score": 256,
+    "num_comments": 40,
+    "author": "hauntsaninja",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47606560,
+    "title": "Show HN: Dull – Instagram Without Reels, YouTube Without Shorts (iOS)",
+    "category": "entertainment",
+    "score": 69,
+    "num_comments": 56,
+    "author": "kasparnoor",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47603966,
+    "title": "Show HN: Flight-Viz – 10K flights on a 3D globe in 3.5MB of Rust+WASM",
+    "category": "entertainment",
+    "score": 72,
+    "num_comments": 37,
+    "author": "coolwulf",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47609372,
+    "title": "Show HN: Semantic atlas of 188 constitutions in 3D (30k articles, embeddings)",
+    "category": "entertainment",
+    "score": 6,
+    "num_comments": 1,
+    "author": "joaoli131",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47574871,
+    "title": "Show HN: Zerobox – Sandbox any command with file, network, credential controls",
+    "category": "entertainment",
+    "score": 119,
+    "num_comments": 85,
+    "author": "afshinmeh",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47589856,
+    "title": "Show HN: Postgres extension for BM25 relevance-ranked full-text search",
+    "category": "entertainment",
+    "score": 188,
+    "num_comments": 57,
+    "author": "tjgreen",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47606946,
+    "title": "Show HN: Mkdnsite – Markdown-native web server for humans (HTML) and agents (md)",
+    "category": "entertainment",
+    "score": 4,
+    "num_comments": 0,
+    "author": "nexdrew",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47603534,
+    "title": "A new way to measure poverty shows the US falling behind Europe",
+    "category": "entertainment",
+    "score": 90,
+    "num_comments": 79,
+    "author": "_DeadFred_",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47555035,
+    "title": "Show HN: Loreline, narrative language transpiled via Haxe: C++/C#/JS/Java/Py/Lua",
+    "category": "entertainment",
+    "score": 70,
+    "num_comments": 20,
+    "author": "jeremyfa",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47566143,
+    "title": "My MacBook keyboard is broken and it's insanely expensive to fix",
+    "category": "entertainment",
+    "score": 381,
+    "num_comments": 532,
+    "author": "TobiasBerg",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47588324,
+    "title": "Show HN: Sundial – a new way to look at a weather forecast",
+    "category": "entertainment",
+    "score": 56,
+    "num_comments": 24,
+    "author": "izaidi",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47601806,
+    "title": "Show HN: Max Headbox, a local agent that fits on a Raspberry Pi 5",
+    "category": "entertainment",
+    "score": 4,
+    "num_comments": 0,
+    "author": "syx",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47558094,
+    "title": "Show HN: QuickBEAM – run JavaScript as supervised Erlang/OTP processes",
+    "category": "entertainment",
+    "score": 110,
+    "num_comments": 16,
+    "author": "dannote",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47567049,
+    "title": "Show HN: Crazierl – An Erlang Operating System",
+    "category": "entertainment",
+    "score": 72,
+    "num_comments": 14,
+    "author": "toast0",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47589451,
+    "title": "Show HN: Hyprmoncfg – Terminal-based monitor config manager for Hyprland",
+    "category": "entertainment",
+    "score": 11,
+    "num_comments": 4,
+    "author": "earcar",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47563103,
+    "title": "Show HN: BreezePDF – Free, in-browser PDF editor",
+    "category": "entertainment",
+    "score": 96,
+    "num_comments": 46,
+    "author": "philjohnson",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47603123,
+    "title": "Show HN: Aphelo – A Redis-like store in C++ with Progressive Rehashing",
+    "category": "entertainment",
+    "score": 5,
+    "num_comments": 1,
+    "author": "pranit_garje",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47587191,
+    "title": "Show HN: Rust UEFI UI Lib",
+    "category": "entertainment",
+    "score": 6,
+    "num_comments": 2,
+    "author": "supernihil",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47565831,
+    "title": "Show HN: I made a \"programming language\" looking for feedback",
+    "category": "entertainment",
+    "score": 37,
+    "num_comments": 39,
+    "author": "alonsovm",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47604354,
+    "title": "TurboQuant KV Compression and SSD Expert Streaming for M5 Pro and IOS",
+    "category": "entertainment",
+    "score": 76,
+    "num_comments": 46,
+    "author": "aegis_camera",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47571401,
+    "title": "Show HN: The Alphabetical Clock",
+    "category": "entertainment",
+    "score": 40,
+    "num_comments": 24,
+    "author": "secretdark",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47575910,
+    "title": "Show HN: A 3D Body Scan for Nine Cents – Without SMPL",
+    "category": "entertainment",
+    "score": 17,
+    "num_comments": 4,
+    "author": "arkadiuss",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47589900,
+    "title": "Show HN: Lazy-tool: reducing prompt bloat in MCP-based agent workflows",
+    "category": "entertainment",
+    "score": 21,
+    "num_comments": 2,
+    "author": "like-to-code1",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47598960,
+    "title": "Show HN: DreamGraph MCP v5 – An open source autonomous cognitive layer",
+    "category": "entertainment",
+    "score": 4,
+    "num_comments": 0,
+    "author": "mmethodz",
+    "collected_at": "2026-04-02 12:26:16"
+  },
+  {
+    "post_id": 47549160,
+    "title": "Show HN: Twitch Roulette – Find live streamers who need views the most",
+    "category": "entertainment",
+    "score": 179,
+    "num_comments": 94,
+    "author": "ellg",
+    "collected_at": "2026-04-02 12:26:16"
+  }
+]
