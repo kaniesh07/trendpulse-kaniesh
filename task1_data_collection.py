@@ -19,8 +19,8 @@ CATEGORIES = {
 }
 
 HEADERS        = {"User-Agent": "TrendPulse/1.0"}
-MAX_PER_CAT    = 25          # up to 25 stories per category
-TOP_N_IDS      = 500         # how many IDs to pull from HN
+MAX_PER_CAT    = 30          
+TOP_N_IDS      = 1000         # how many IDs to pull from HackerNews
 
 BASE_URL       = "https://hacker-news.firebaseio.com/v0"
 
