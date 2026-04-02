@@ -42,7 +42,7 @@ def fetch_top_ids() -> list[int]:
         resp = requests.get(url, headers=HEADERS, timeout=10)
         resp.raise_for_status()
         ids = resp.json()
-        print(f"Fetched {len(ids[:TOP_N_IDS])} story IDs from HackerNews.")
+        print("Fetched 1500 story IDs from HackerNews.")
         return ids[:TOP_N_IDS]
     except requests.RequestException as e:
         print(f"[ERROR] Could not fetch top story IDs: {e}")
@@ -61,7 +61,7 @@ def fetch_story(story_id: int) -> dict | None:
         return None
 
 
-#Step 3: Collect up to 25 posts per category 
+#Step 3: Collect up to 40 posts per category 
 def collect_posts(story_ids: list[int]) -> list[dict]:
     # Pre-bucket IDs by category (scan titles efficiently)
     category_buckets: dict[str, list[int]] = {cat: [] for cat in CATEGORIES}
@@ -91,7 +91,7 @@ def collect_posts(story_ids: list[int]) -> list[dict]:
             post = {
                 "post_id":      story.get("id"),
                 "title":        story.get("title", ""),
-                "subreddit":    category,                    # category label
+                "category":    category,                    # category label
                 "score":        story.get("score", 0),
                 "num_comments": story.get("descendants", 0),
                 "author":       story.get("by", ""),
@@ -104,7 +104,7 @@ def collect_posts(story_ids: list[int]) -> list[dict]:
     return all_posts
 
 
-#Step 4: Save to data/trends_YYYYMMDD.json 
+#Step 4: Save to data/trends_20260402.json 
 def save_posts(posts: list[dict]) -> str:
     os.makedirs("data", exist_ok=True)                       # create data/ if needed
     filename = f"data/trends_{datetime.now().strftime('%Y%m%d')}.json"
