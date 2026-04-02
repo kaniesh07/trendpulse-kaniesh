@@ -115,7 +115,7 @@ def save_posts(posts: list[dict]) -> str:
     return filename
 
 
-#Main 
+
 def main():
     print("=== TrendPulse — Task 1: Data Collection ===\n")
 
